@@ -503,18 +503,42 @@ figure {
 }
 
 .work-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   overflow: hidden;
   background: var(--band-surface);
   border: 1px solid var(--band-line);
   border-radius: var(--radius-md);
+  cursor: pointer;
   transition: transform 180ms ease, border-color 180ms ease;
 }
 
 .work-card:hover {
   transform: translateY(-2px);
   border-color: #48433b;
+}
+
+.work-card:hover .band-accent-link {
+  color: var(--band-accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.work-card:focus-within {
+  border-color: var(--band-accent);
+}
+
+.work-card__links .band-accent-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.work-card__links .band-link {
+  position: relative;
+  z-index: 2;
 }
 
 .work-card__plate {
