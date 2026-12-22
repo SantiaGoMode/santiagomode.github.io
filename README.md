@@ -1,15 +1,19 @@
 # santiagomode.github.io
 
-The source for Cris Santiago's projects page.
+The source for Cris Santiago's personal website.
 
-- [Projects](https://santiagomode.github.io/)
-- [Articles](https://santiagomode.github.io/articles.html)
+- [Overview](https://santiagomode.github.io/)
+- [Projects](https://santiagomode.github.io/projects.html)
+- [Writing & Media](https://santiagomode.github.io/articles.html)
+- [About](https://santiagomode.github.io/about.html)
 
-## Current projects
+## Featured projects
 
 - [Apptio Skills Registry](https://santiagomode.github.io/apptio-skills-registry/):
   live project page
 - [CapEx / OpEx Classifier](https://santiagomode.github.io/capex_opex_classifier/):
+  live project page
+- [FreshBooks Timesheet MCP](https://santiagomode.github.io/freshbooks-timesheet-mcp/):
   live project page
 
 ## Early projects
